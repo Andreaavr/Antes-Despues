@@ -12,6 +12,12 @@ Eliges un modo (Año o Artista) y un nivel:
 Dentro del rango del nivel, el agente sube o baja la dificultad según tu racha y tus vidas. A más dificultad, el año de referencia está más cerca del real y los artistas falsos son de la misma época.
 Un **agente de IA** (un modelo de Ollama con herramientas) elige cada ronda según tus fallos, y un **harness** lo guía, lo limita y comprueba sus decisiones.
 
+## Diagrama UML
+
+Diagrama de clases del programa: paquetes MVC, patrones de diseño, agente y harness.
+
+[![Diagrama de clases UML](docs/diagrama-uml.png)](docs/diagrama-uml.png)
+
 ## Ejecutar
 
 Necesitas Java 17 o superior, Maven e internet (para el audio).
