@@ -1,0 +1,13 @@
+# Compilación de Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Trazas del agente (se generan al jugar)
+trazas/
+
+# Sistema
+.DS_Store
