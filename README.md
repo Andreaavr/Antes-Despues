@@ -18,6 +18,16 @@ Diagrama de clases del programa: paquetes MVC, patrones de diseño, agente y har
 
 [![Diagrama de clases UML](docs/diagrama-uml.png)](docs/diagrama-uml.png)
 
+### Patrones de diseño
+
+| Estado | Estrategia |
+|---|---|
+| ![Patrón Estado](docs/patron-estado.png) | ![Patrón Estrategia](docs/patron-estrategia.png) |
+
+| Fachada | Adaptador |
+|---|---|
+| ![Patrón Fachada](docs/patron-fachada.png) | ![Patrón Adaptador](docs/patron-adaptador.png) |
+
 ## Ejecutar
 
 Necesitas Java 17 o superior, Maven e internet (para el audio).
